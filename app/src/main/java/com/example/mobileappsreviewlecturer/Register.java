@@ -34,7 +34,7 @@ public class Register extends AppCompatActivity {
         etEmail = findViewById(R.id.etEmail);
         etPassword = findViewById(R.id.etPassword);
         registerBtn = findViewById(R.id.registerBtn);
-        databaseReference = FirebaseDatabase.getInstance().getReferenceFromUrl("https://mobileappsreviewlecturer-default-rtdb.firebaseio.com/");
+        databaseReference = FirebaseDatabase.getInstance().getReferenceFromUrl(" set your url database firebase");
 
 
         registerBtn.setOnClickListener(new View.OnClickListener() {
